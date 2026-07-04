@@ -1,0 +1,21 @@
+# Maven
+target/
+*.jar
+*.war
+
+# VS Code
+.vscode/
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
